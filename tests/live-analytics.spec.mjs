@@ -51,7 +51,8 @@ async function mockAnalytics(page) {
         data = {
           total: 8,
           total_events: 0,
-          stats: [{ day: "2026-10-24", daily: 8 }],
+          // Use today (UTC) so the mock stays inside the dashboard's date window as time passes.
+          stats: [{ day: new Date().toISOString().slice(0, 10), daily: 8 }],
         };
       } else
         data = {
