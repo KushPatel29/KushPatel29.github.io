@@ -9,6 +9,7 @@ const ROLES = [
   "data-analyst",
   "bi-developer",
   "analytics-engineer",
+  "data-integration-analyst",
   "data-engineer",
   "business-analyst",
   "financial-analyst",

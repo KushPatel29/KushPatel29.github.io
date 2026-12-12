@@ -1,7 +1,7 @@
 # Evidence inventory — Kush Patel
 
 inventory-verified: 2026-10-26
-manifest-totals: 22 projects · 14744 tests
+manifest-totals: 23 projects · 15129 tests
 
 This ledger is the fallback when `scripts/evidence-snapshot.mjs` cannot run (no
 repo checkout). When the snapshot runs, the snapshot wins wherever the two
@@ -20,9 +20,9 @@ must survive any rewrite · 7 Projects
 
 | Fact | Status | Source |
 |---|---|---|
-| Location | Vancouver, BC | résumé header |
+| Location | Toronto, ON | résumé header |
 | Work authorization | **Canada: legally eligible.** Any other country: **not stated** | résumé header |
-| Mobility | Open to remote and relocation **across Canada** | résumé header |
+| Mobility | Open to roles **across Canada**, including remote | résumé header |
 | Availability | Available immediately | résumé header |
 | Current employment | No role listed after Jun 2026 | Experience |
 | Salary expectation | not stated | — |
@@ -72,7 +72,7 @@ exception reporting; standardised reporting pack; Excel.
   3.76, Vancouver, Sep 2022 – Jun 2024. Coursework: machine learning, deep
   learning, NLP/LLMs, time-series forecasting, statistical inference, data
   mining, cloud data platforms. Capstone grew into Ask Your Data.
-- Gujarat Technological University — B.Eng. Computer Science, Aug 2017 – Aug 2021.
+- Gujarat Technological University — B.Eng. Computer Engineering, Aug 2017 – Aug 2021.
 - Award: first prize, 2024 wildfire-prediction hackathon (team).
 - Completed: Google Data Analytics Professional Certificate (Oct 2023); UC
   Davis SQL for Data Science (Jan 2025); IBM Python for Data Science, AI &
@@ -214,6 +214,7 @@ Mirrors `portfolio-manifest.json` (checked by `tools/check-role-fit-skill.mjs`).
 | Customer Recommendation Engine | p-customer-rec | 833 | synthetic | yes | DS — recommender, pre-registered experiment |
 | HR Attrition Analytics | p-hr-attrition | 823 | synthetic | yes | DA, people analytics — survival analysis, SQL |
 | Supply Chain Analytics — dbt | p-dbt | 157 | synthetic | no | AE — dbt contracts, unit tests, SCD2, MetricFlow, Databricks and Snowflake runs reconciled to DuckDB; nightly Airflow scheduler in CI |
+| Retro Client Data Intake | p-retro-intake | 385 | synthetic | yes | data integration, BI, data analyst, BA — monthly client-file intake for a life retrocession reinsurer on synthetic files: hash-logged intake, per-client layout mapping to one standard format, 23 set-based SQL rules, reconciliation to control totals and last month's inforce, load-or-hold gate, exception report and follow-up email per client; 156 of 156 planted problems caught, 0 false alarms; T-SQL version, PowerShell intake, ADF template (not deployed), six-page Power BI PBIP | 
 | Toronto Produce Market Pulse | p-market-pulse | 101 | public-open-data-and-synthetic | yes | pricing/commercial DA, FA, BI — 68,593 real Toronto wholesale prices; pricing-policy replay, customer terms, margin variance by cause, price-volume-mix bridge, promotion break-even and ROI; Excel with VBA monthly pack; Power BI model in TMDL (38 measures, dynamic RLS, fr-CA translations) opened and queried in Desktop |
 | Legacy-to-Fabric Migration | p-migration | 486 | synthetic | yes | DE, BA — GO/NO-GO cutover gate, charter, RACI, 16-story backlog with CI-executed acceptance criteria |
 

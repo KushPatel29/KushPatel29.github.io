@@ -51,6 +51,7 @@ const ROLE_VIEWS = [...html.matchAll(/<article class="fit-panel" id="fit-([a-z-]
 const ROLE_RULES = [
   [/data\s*scien|machine learning|\bml\b|\bai\b/i, "data-scientist"],
   [/analytics engineer/i, "analytics-engineer"],
+  [/data integration|integration (analyst|specialist)|data onboarding|data intake/i, "data-integration-analyst"],
   [/data engineer|\betl\b|pipeline|data platform/i, "data-engineer"],
   [/business (systems )?analyst|\bba\b|product owner|process analyst/i, "business-analyst"],
   [/financ|fp&a|\bfpa\b|accounting|controller|pricing/i, "financial-analyst"],

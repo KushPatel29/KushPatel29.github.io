@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "2026-10-30",
+  "lastVerified": "2026-12-12",
   "owner": "Kush Patel",
   "portfolio": "https://kushpatel29.github.io/",
   "totals": {
-    "promotedProjects": 22,
-    "automatedTests": 14744
+    "promotedProjects": 23,
+    "automatedTests": 15129
   },
   "claimPolicy": {
     "implemented": "Public code and current evidence are reproducible.",
@@ -688,6 +688,38 @@
         "https://github.com/KushPatel29/legacy-to-fabric-migration/tree/master/examples/gis_asset_integration",
         "https://github.com/KushPatel29/legacy-to-fabric-migration/blob/master/docs/business-analysis/ASSET_CAPITAL_PROGRAM_BUSINESS_CASE.md",
         "https://github.com/KushPatel29/legacy-to-fabric-migration/blob/master/docs/business-analysis/MANUAL_UAT_EXECUTION.md"
+      ]
+    },
+    {
+      "id": "retro-client-data-intake",
+      "cardId": "p-retro-intake",
+      "title": "Retro Client Data Intake",
+      "repository": "https://github.com/KushPatel29/retro-client-data-intake",
+      "liveApp": "https://retro-intake-kp.streamlit.app/",
+      "liveStatus": "live-demo",
+      "testCount": 385,
+      "testCommand": "python -m pytest -q",
+      "dataClassification": "synthetic",
+      "priority": "specialist",
+      "productShape": "Twenty-page Streamlit app over a Python and SQL intake pipeline, with a six-page Power BI project (PBIP), a SQL Server version in T-SQL, a PowerShell intake script and an Azure Data Factory template",
+      "primaryDecision": "Which client files can load this month, which must be held, and what exactly does each client need to fix?",
+      "capabilities": [
+        "data-integration",
+        "data-mapping",
+        "data-validation",
+        "reconciliation",
+        "sql",
+        "t-sql",
+        "power-bi-pbip",
+        "powershell",
+        "azure-data-factory",
+        "genai-guardrails"
+      ],
+      "evidence": [
+        "https://github.com/KushPatel29/retro-client-data-intake/blob/main/README.md",
+        "https://github.com/KushPatel29/retro-client-data-intake/blob/main/docs/runbook.md",
+        "https://github.com/KushPatel29/retro-client-data-intake/blob/main/powerbi/README.md",
+        "https://github.com/KushPatel29/retro-client-data-intake/actions/workflows/ci.yml"
       ]
     },
     {

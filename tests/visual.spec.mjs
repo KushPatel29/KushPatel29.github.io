@@ -30,7 +30,7 @@ async function assertResponsiveShell(page, projectName) {
   );
   expect(shell.hero?.width, "hero must remain visible").toBeGreaterThan(shell.viewport * 0.8);
   expect(shell.fit?.width, "role fit must remain visible").toBeGreaterThan(shell.viewport * 0.8);
-  expect(shell.tabs).toHaveLength(8);
+  expect(shell.tabs).toHaveLength(9);
   for (const box of shell.tabs) {
     expect(box.width, "each role tab must remain visible").toBeGreaterThan(0);
     expect(box.height, "each role tab must keep a usable target").toBeGreaterThanOrEqual(44);
@@ -39,7 +39,7 @@ async function assertResponsiveShell(page, projectName) {
   expect(shell.panels[0].height).toBeGreaterThan(0);
 
   // The three target roles share the first row on a desktop and stack on a
-  // phone; the other five sit in a quieter row below them.
+  // phone; the other six sit in a quieter row below them.
   const firstRow = shell.tabs.filter((box) => Math.abs(box.top - shell.tabs[0].top) < 2).length;
   expect(firstRow).toBe(projectName.includes("desktop") ? 3 : 1);
 }

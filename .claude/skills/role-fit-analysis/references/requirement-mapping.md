@@ -22,6 +22,7 @@ whose duties are pipelines is a data engineering role.
 | **Data Analyst** (insights, reporting, operations, product, marketing analyst) | SQL; a BI tool; stakeholder questions → findings; data quality | `data-analyst` | Retail Analytics Platform, Pricing & Costing, Finance models; GrowthOps OS for marketing, growth and revenue-ops postings (attribution, platform vs CRM vs cash reconciliation, UTM/CRM hygiene, funnel, A/B test readout) | live GA4 / ad-platform / HubSpot account work (GrowthOps uses synthetic data and simulated adapters); a named BI tool other than Power BI |
 | **BI / Reporting Analyst, BI Developer** | Power BI or named BI tool; data modelling; DAX; RLS; report delivery | `bi-developer` | Supply Chain Control Tower, GL Recon, Health System | Tableau/Looker/Qlik as *primary* tool in a job; SSAS; PL-300 required |
 | **Analytics Engineer** | dbt; dimensional modelling; tests/CI; cloud warehouse; metric definitions | `analytics-engineer` | Supply Chain Analytics — dbt, Retail Analytics Platform, BC finance | dbt **in production**; Snowflake/BigQuery named as required; Looker/LookML in production |
+| **Data Integration Analyst** (data integration specialist, client data analyst, data onboarding analyst) | source-system and client-file integration; mapping; validation rules; reconciliation to control totals; SQL | `data-integration-analyst` | Retro Client Data Intake, BC finance, Legacy-to-Fabric Migration | named integration platforms (Informatica, MuleSoft, Boomi); SSIS/ADF in production beyond Two Rivers; insurance/reinsurance domain in a job |
 | **Data Engineer** | pipelines/ELT; orchestration; cloud platform; data quality; scale | `data-engineer` | Control Tower, Legacy-to-Fabric Migration, BC finance | AWS/GCP; Kafka/streaming; Terraform; Airflow in production; years of pure DE |
 | **Business Analyst / Business Systems Analyst** | elicitation; process mapping; UAT; documentation; stakeholder management | `business-analyst` | Legacy-to-Fabric Migration, Inventory Analytics, delivery documents | Agile/Jira/user stories; named ERP/CRM configuration; CBAP; BRDs in a job |
 | **Financial / FP&A Analyst** | Excel modelling; variance; close/reconciliation; budgeting and forecasting | `financial-analyst` | Finance models (Excel + Power BI), GL Recon, Pricing | CPA/CFA; paid budgeting/FP&A cycle; three-statement/DCF; named ERP (SAP, Oracle, NetSuite) |
@@ -69,7 +70,7 @@ evidence, it is a real gap.
 | "statistics", "regression", "hypothesis testing" | geo holdout, diff-in-diff, permutation test, survival, LINEST; MPS | PROJECT+DEGREE |
 | "experimentation", "A/B testing" | pre-registered experiment design, geo holdout | PROJECT |
 | "R or Python", "Python or similar" | Python | PAID |
-| "degree in a quantitative field" | B.Eng. Computer Science; MPS Analytics | DEGREE |
+| "degree in a quantitative field" | B.Eng. Computer Engineering; MPS Analytics | DEGREE |
 
 ### Named tools: match, adjacent, or real
 
@@ -112,9 +113,9 @@ can substitute for. Total years count, but years with a particular tool do not
 | Gate | How to evaluate |
 |---|---|
 | Work authorization / sponsorship | Canada: met. Anything else: **unknown**. Ask; never assume. |
-| Location / on-site / relocation | Vancouver; open to remote and relocation across Canada. Outside Canada: unknown. Hybrid in another Canadian city: met (relocation stated). |
+| Location / on-site / relocation | Toronto; open to roles across Canada, including remote. Outside Canada: unknown. Hybrid in another Canadian city: met (relocation stated). |
 | Minimum total years | compare against 4 yrs 3 mos paid. If 1 year short with strong core coverage: flag as soft. If 2+ years short: unmet. **"N years or an equivalent combination of education and experience"** is soft, not a gate: count the MPS and B.Eng. as the posting invites, and say so. |
-| Required degree | B.Eng. CS, MPS Analytics. |
+| Required degree | B.Eng. Computer Engineering, MPS Analytics. |
 | Required certification or designation | only completed certs count. DP-600 in progress = unmet, but say "in progress". |
 | Clearance, licence, language, travel, shifts | not stated → unknown; ask. |
 | People management | none stated → unmet if required. |

@@ -88,7 +88,7 @@
 
   /* ---------- 3. Role fit ----------
      Eight panels, one per role family. Without this script they are a
-     list of links followed by all eight panels; here they become tabs.
+     list of links followed by all nine panels; here they become tabs.
      ?role=<slug> (or #fit-<slug>) opens one directly, which is the link an
      application should carry: tools/make-link.mjs writes it. Runs before
      the work filter because restoreLocation() scrolls to the hash target,

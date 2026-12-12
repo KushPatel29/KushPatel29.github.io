@@ -1,4 +1,4 @@
-import { readAnalytics } from "./live-model.js?v=3c5ad3c661e2";
+import { readAnalytics } from "./live-model.js?v=70eb11436567";
 const $ = (s) => document.querySelector(s),
   KEY = "portfolio_owner_read_key";
 let token = "",

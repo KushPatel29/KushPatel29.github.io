@@ -2829,7 +2829,7 @@ a.card-open-evidence:hover { color: var(--amber); }
 @media (min-width: 761px) {
   .fit-tabs { grid-template-columns: repeat(15, minmax(0, 1fr)); }
   .fit-tabs > .fit-tab:not(.fit-tab-more) { grid-column: span 5; }
-  .fit-tabs > .fit-tab-more { grid-column: span 3; }
+  .fit-tabs > .fit-tab-more { grid-column: span 5; }
 }
 @media (max-width: 760px) {
   .fit-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
