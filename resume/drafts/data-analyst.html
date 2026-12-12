@@ -1,0 +1,117 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Kush Patel — Data Analyst Resume (draft)</title>
+<!-- DRAFT for Kush's review: not linked from the site. Renders to resume/drafts/Kush-Patel-Resume-Data-Analyst.pdf. Move to resume/roles/ once approved. -->
+<link rel="stylesheet" href="../resume.css">
+
+<div class="resume-page" data-page="1">
+<header>
+  <h1>Kush Patel</h1>
+  <p class="role">Data Analyst &nbsp;|&nbsp; SQL &middot; Excel &middot; Power BI &middot; Python &nbsp;|&nbsp; Reporting &middot; Reconciliation &middot; KPI Definitions</p>
+  <p class="contact">
+    <span class="item">Toronto, ON</span><span class="sep">|</span><span class="item"><a href="tel:+17786371602">+1 (778) 637-1602</a></span><span class="sep">|</span><span class="item"><a href="mailto:dharma.patel552@gmail.com">dharma.patel552@gmail.com</a></span><span class="sep">|</span><span class="item"><a href="https://www.linkedin.com/in/kush-patel-48885719b/">linkedin.com/in/kush-patel-48885719b</a></span><span class="sep">|</span><span class="item"><a href="https://github.com/KushPatel29">github.com/KushPatel29</a></span><span class="sep">|</span><span class="item"><a href="https://kushpatel29.github.io/">kushpatel29.github.io</a></span>
+  </p>
+  <p class="avail">Based in Toronto &middot; Open to roles across Canada &middot; Legally eligible to work in Canada &middot; Available immediately</p>
+</header>
+<section class="resume-section">
+<h2>Summary</h2>
+<ul>
+  <li>Data analyst with 4+ years answering Sales, Finance and Operations questions with SQL, Excel and Power BI. Previously sole analyst at a perishable-goods distributor and financial analyst handling month-end GL/P&amp;L reconciliation.</li>
+  <li>Defines KPIs with the people who use them, finds why a report doesn&rsquo;t tie out and adds the check that keeps it fixed. Public projects demonstrate independently checked results, on real public data where it exists.</li>
+</ul>
+</section>
+<section class="resume-section">
+<h2>Technical Skills</h2>
+<p class="skill"><b>Analysis &amp; BI:</b> SQL (T-SQL, CTEs, window functions), Power BI (DAX, Power Query, semantic models, RLS/OLS), Excel (Power Pivot, dynamic arrays, LAMBDA, what-if tables), Python/pandas, Tableau, SSRS.</p>
+<p class="skill"><b>Controls &amp; delivery:</b> KPI definitions, reconciliation, data-quality gates, cutover validation, access controls, requirements and UAT; Git, pytest and GitHub Actions in public projects.</p>
+<p class="skill"><b>Data platforms:</b> Microsoft Fabric, Azure Data Factory/Synapse, SQL Server, PySpark, Delta Lake; star schemas, conformed dimensions, SCD Type 1/2, incremental loads and API ingestion.</p>
+<p class="skill"><b>Project execution:</b> dbt on DuckDB, Databricks and Snowflake; Airflow scheduler in nightly CI; Snowflake Streams/Tasks, Snowpark and RBAC; bounded AWS Athena/S3/Glue run. Free/trial accounts and CI are separate from employer production.</p>
+</section>
+<section class="resume-section">
+<h2>Professional Experience</h2>
+
+<div class="job">
+  <div class="job-head">
+    <span class="job-org">Two Rivers Specialty Meats</span>
+    <span class="job-when">Dec 2023 &ndash; Jun 2026 &middot; North Vancouver, BC</span>
+  </div>
+  <p class="job-title">Data Analyst — Operations, Logistics &amp; Enterprise Reporting</p>
+  <ul>
+  <li>As sole analyst, integrated ERP, Square POS, workforce and REST feeds into Bronze/Silver/Gold datasets using Microsoft Fabric, Azure Data Factory/Synapse, SQL and PySpark.</li>
+  <li>Designed the enterprise data mart with star schemas, conformed dimensions and slowly changing dimensions for SKU, supplier, customer, region and channel reporting.</li>
+  <li>Owned the Power BI semantic model, DAX library and drill-through reporting; defined revenue, margin, OTIF and inventory KPIs with Sales, Finance and Supply Chain, secured with RLS/RBAC and column masking.</li>
+  <li>Built source-to-mart GL/P&amp;L and inventory controls, cutting discrepancies an estimated ~45% and reporting errors ~30% (internal directional estimates, not audited).</li>
+  <li>Automated schema, completeness, uniqueness and referential-integrity checks, with anomaly thresholds, exception logs and pipeline alerts.</li>
+  <li>Maintained SSIS and SSRS while moving priority SQL Server pipelines to Fabric notebooks; validated cutover with row counts, checksums and control totals.</li>
+  <li>Delivered FEFO and lot-level traceability, customer inactivity and rep-coverage reporting, and SKU demand forecasts as Python web apps supporting procurement and lower perishable waste.</li>
+</ul>
+</div>
+
+<div class="job">
+  <div class="job-head">
+    <span class="job-org">Shivam Investments</span>
+    <span class="job-when">Dec 2020 &ndash; Jul 2022 &middot; Vadodara, India (hybrid)</span>
+  </div>
+  <p class="job-title">Financial Analyst — Data &amp; Reporting</p>
+  <ul>
+  <li>Gathered requirements from portfolio and risk stakeholders; delivered Power BI dashboards with auditable measure definitions and reconciled GL/P&amp;L figures across sources.</li>
+  <li>Automated recurring preparation with Python and SQL views, replacing spreadsheet consolidation and cutting manual effort an estimated ~40% (internal directional estimate).</li>
+</ul>
+</div>
+<footer class="resume-footer"><span>Kush Patel · <a href="https://kushpatel29.github.io/">kushpatel29.github.io</a></span><span>1 / 2</span></footer>
+</section>
+</div>
+
+<div class="resume-page" data-page="2">
+<section class="resume-section">
+<h2 class="projects-heading">Selected Projects <span style="font-weight:400;letter-spacing:0;text-transform:none;font-size:8.4pt;color:#45525a;">— public code, documents you can download and CI-tested results</span></h2>
+
+<div class="proj">
+  <div class="proj-head">B.C. Local-Government Finance <span class="stack">— SQL, dbt / DuckDB, Python, Excel, Power Query &middot; real public data</span></div>
+  <div class="proj-url"><a href="https://github.com/KushPatel29/bc-local-government-finance">github.com/KushPatel29/bc-local-government-finance</a></div>
+  <p><b>Analytics engineering on official filings:</b> 90 provincial files held to written contracts, a dbt model with 31 data tests, and an Excel planning model for any of 161 municipalities. Found that the 68 municipalities investing below renewal need are $570M a year short, and caught the Province&rsquo;s own data defects, including a population file where 77 of 161 rows belong to other places.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head">GrowthOps OS <span class="stack">— Power BI (DAX), Excel, SQL, dbt, Python</span></div>
+  <div class="proj-url"><a href="https://github.com/KushPatel29/GrowthOps-OS">github.com/KushPatel29/GrowthOps-OS</a> &middot; live: <a href="https://growthops-os.streamlit.app/">growthops-os.streamlit.app</a></div>
+  <p><b>Revenue reconciliation and BI:</b> Ad platforms claimed $3.72M in revenue; the business collected $3.06M, and two bridges explain every dollar between them. On synthetic business data, a seven-page Power BI report with more than 200 documented DAX measures and a formula-driven Excel workbook reach the same findings independently and agree to the cent: Meta&rsquo;s 7.3&times; return on ad spend is 3.3&times; on collected cash, and a nine-point drop in lead quality traces to one new campaign.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head">Toronto Produce Market Pulse <span class="stack">— Python, SQL, Excel / VBA, Power BI (TMDL), Streamlit &middot; real public prices</span></div>
+  <div class="proj-url"><a href="https://github.com/KushPatel29/toronto-produce-market-pulse">github.com/KushPatel29/toronto-produce-market-pulse</a> &middot; live: <a href="https://toronto-fresh-market-pulse.streamlit.app">toronto-fresh-market-pulse.streamlit.app</a></div>
+  <p><b>Pricing and margin on real market prices:</b> on 68,593 real Toronto wholesale prices, a 5-point margin band cuts weeks more than 10 points under target from 18.5% to 11.2%, with fewer than half the price changes of weekly repricing. Gross margin from 2019 to 2023 is bridged item by item into volume, mix, list price, discounts and cost. The numbers tie out in Python, SQL, Excel (with a VBA monthly pack) and a Power BI model kept as TMDL code.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head">GL / P&amp;L Reconciliation <span class="stack">— T-SQL, SQLite, Power BI, Tableau &middot; synthetic data</span></div>
+  <div class="proj-url"><a href="https://github.com/KushPatel29/gl-reconciliation-dashboard">github.com/KushPatel29/gl-reconciliation-dashboard</a></div>
+  <p><b>Controls that refuse to fake a sign-off:</b> a close-certification engine tests all 5,400 journal entries and enforces segregation of duties; at month-end 8 of 60 account-periods certify, 9 go to a named reviewer and 43 are blocked.</p>
+</div>
+
+<div class="proj">
+  <div class="proj-head">Retro Client Data Intake <span class="stack">— Python, SQL (DuckDB, T-SQL), Power BI (PBIP), PowerShell &middot; synthetic data</span></div>
+  <div class="proj-url"><a href="https://github.com/KushPatel29/retro-client-data-intake">github.com/KushPatel29/retro-client-data-intake</a> &middot; live: <a href="https://retro-intake-kp.streamlit.app/">retro-intake-kp.streamlit.app</a></div>
+  <p><b>Client files that arrive messy and leave reconciled:</b> monthly policy files from ceding companies, each in its own layout, are logged by hash, mapped to one standard format, run through 23 SQL rules and reconciled to the client&rsquo;s control totals and last month&rsquo;s inforce, then loaded or held with a fix list for the client. All 156 planted problems are caught, with no false alarms on clean data.</p>
+</div>
+
+23 public projects and 18 hosted demos, including FP&amp;A, retail metric governance and prospectively graded wildfire forecasts, at <a href="https://kushpatel29.github.io/">kushpatel29.github.io</a>. Three captioned flagship tours explain the question, result and checks.</p>
+</section>
+<section class="resume-section">
+<h2>Education</h2>
+<div class="edu">
+  <span><b>Northeastern University</b> — Master of Professional Studies in Analytics (Applied Machine Intelligence), GPA 3.76/4.0 &middot; Vancouver, BC</span>
+  <span class="edu-when">Sep 2022 &ndash; Jun 2024</span>
+</div>
+<div class="edu">
+  <span><b>Gujarat Technological University</b> — Bachelor of Engineering, Computer Engineering &middot; India</span>
+  <span class="edu-when">Aug 2017 &ndash; Aug 2021</span>
+</div>
+</section>
+<section class="resume-section">
+<h2>Awards &amp; Certifications</h2>
+<p class="certs"><b>First prize, 2024 wildfire-prediction hackathon</b> (<a href="https://github.com/KushPatel29/wildfire-prediction-app">now a live forecast</a>) &middot; Google Data Analytics Professional Certificate &middot; UC Davis SQL for Data Science &middot; IBM Python for Data Science, AI &amp; Development &middot; Databricks Fundamentals. Preparing for the Microsoft DP-600 (Fabric Analytics Engineer) exam.</p>
+</section>
+<footer class="resume-footer"><span>Kush Patel · <a href="https://kushpatel29.github.io/">kushpatel29.github.io</a></span><span>2 / 2</span></footer>
+</div>

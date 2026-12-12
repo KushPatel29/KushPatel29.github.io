@@ -1,0 +1,49 @@
+# Temporary: renders the draft résumés on a branch whose editor has no
+# browser. Runs only on a commit tagged [render-drafts], commits the PDFs
+# back, and is removed before the branch merges.
+name: render-drafts-tmp
+
+on:
+  push:
+    branches: [claude/role-resume-drafts]
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    if: contains(github.event.head_commit.message, '[render-drafts]')
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install renderer
+        run: |
+          corepack enable
+          corepack prepare pnpm@11.19.0 --activate
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+          sudo apt-get install -y fonts-crosextra-carlito
+          pip install pypdf==5.9.0
+      - name: Render the drafts
+        run: node resume/drafts/render-drafts.mjs
+      - name: Every draft is two pages and ATS-readable
+        run: |
+          for pdf in resume/drafts/*.pdf; do
+            pages=$(python -c "import pypdf,sys; print(len(pypdf.PdfReader(sys.argv[1]).pages))" "$pdf")
+            echo "$pdf: $pages pages"
+            [ "$pages" -eq 2 ] || { echo "::error::$pdf has $pages pages"; exit 1; }
+            python .claude/skills/job-scout/scripts/ats_check.py "$pdf"
+          done
+      - name: Commit the rendered files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add resume/drafts
+          git commit -m "Render draft résumé PDFs" || echo "nothing changed"
+          git push
