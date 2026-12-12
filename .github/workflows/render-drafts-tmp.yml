@@ -34,12 +34,14 @@ jobs:
         run: node resume/drafts/render-drafts.mjs
       - name: Every draft is two pages and ATS-readable
         run: |
+          bad=0
           for pdf in resume/drafts/*.pdf; do
-            pages=$(python -c "import pypdf,sys; print(len(pypdf.PdfReader(sys.argv[1]).pages))" "$pdf")
+            pages=$(python -c "import pypdf,sys; r=pypdf.PdfReader(sys.argv[1]); print(len(r.pages)); print(len(r.pages[-1].extract_text()), file=sys.stderr)" "$pdf")
             echo "$pdf: $pages pages"
-            [ "$pages" -eq 2 ] || { echo "::error::$pdf has $pages pages"; exit 1; }
-            python .claude/skills/job-scout/scripts/ats_check.py "$pdf"
+            [ "$pages" -eq 2 ] || { echo "::error::$pdf has $pages pages"; bad=1; }
+            python .claude/skills/job-scout/scripts/ats_check.py "$pdf" || bad=1
           done
+          exit $bad
       - name: Commit the rendered files
         run: |
           git config user.name "github-actions[bot]"
