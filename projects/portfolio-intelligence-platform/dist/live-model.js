@@ -36,6 +36,7 @@ export const AREA_LABELS = {
   "p-hubspot-crm": "HubSpot CRM",
   "p-portfolio-intelligence": "Portfolio Intelligence",
   "p-market-pulse": "Market Pulse",
+  "p-retro-intake": "Retro Intake",
 };
 
 export function modelHits(hits) {
