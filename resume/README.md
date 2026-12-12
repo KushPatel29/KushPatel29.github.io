@@ -14,9 +14,9 @@ of the portfolio is built on.
 ## Role variants
 
 `roles/*.html` are the same person, dates and projects, ordered and worded for one
-role family each: data scientist, analytics engineer, data engineer, business
-analyst, financial analyst, and AML / financial-crime analyst. `resume.html` stays
-the general résumé for data analyst, BI and supply-chain roles. All of them share
+role family each: data analyst, BI developer, supply chain analyst, data scientist,
+analytics engineer, data engineer, business analyst, financial analyst, and AML /
+financial-crime analyst. `resume.html` stays the general résumé. All of them share
 `resume.css`, and `tools/check-resume.mjs` holds every one to the facts the site
 states (end dates, city, the master's dates, each listed project being on the page,
 no headline test totals) and requires each variant's PDF to be offered on the page.
