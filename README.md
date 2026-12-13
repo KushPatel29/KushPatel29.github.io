@@ -21,7 +21,7 @@ Chain Control Tower** (a contract-tested PySpark/Delta pipeline under a Power BI
 control tower) and **B.C. Local-Government Finance** (dbt over 90 official
 filings, real public data). Each case study opens with a 64–72 second
 captioned video tour (`assets/video/`, rendered by `tools/video/` from the
-project's real screenshots and test output). The other eighteen projects follow in brief,
+project's real screenshots and test output). The other twenty-one projects follow in brief,
 with the same `#p-…` anchors as before so links already sent still land.
 
 The page states no test totals and no self-assigned scores. Each repository
@@ -169,7 +169,7 @@ Lighthouse gates on every push and PR to `main`, plus a weekly run for checks
 that depend on other people's servers. Third-party Actions are pinned to full
 commit SHAs and Dependabot proposes reviewed updates.
 
-**`tools/check-portfolio-manifest.mjs`** reconciles all twenty-three project
+**`tools/check-portfolio-manifest.mjs`** reconciles all twenty-four project
 records to the actual HTML. A release fails when a card title, repository,
 live-app link or verification date drifts, or if the page starts printing a
 test total again. It also requires
@@ -179,7 +179,7 @@ the portfolio's public claims and product strategy in one reviewable place.
 **`tools/check-role-fit.mjs`** reads every Role fit panel and fails if a row
 has no source, if its chip disagrees with its tick, if the "Tied out" totals
 differ from the rows above them, or if a reading-list link lands nowhere.
-**`tools/check-headline-counts.mjs`** holds the "23 projects / 18 live demos"
+**`tools/check-headline-counts.mjs`** holds the "24 projects / 18 live demos"
 figures — hero band, link-preview descriptions and prose headings, digits or
 words — to the manifest.
 
