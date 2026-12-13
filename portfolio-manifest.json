@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "lastVerified": "2026-12-12",
+  "lastVerified": "2026-12-13",
   "owner": "Kush Patel",
   "portfolio": "https://kushpatel29.github.io/",
   "totals": {
-    "promotedProjects": 23,
-    "automatedTests": 15130
+    "promotedProjects": 24,
+    "automatedTests": 15175
   },
   "claimPolicy": {
     "implemented": "Public code and current evidence are reproducible.",
@@ -720,6 +720,38 @@
         "https://github.com/KushPatel29/retro-client-data-intake/blob/main/docs/runbook.md",
         "https://github.com/KushPatel29/retro-client-data-intake/blob/main/powerbi/README.md",
         "https://github.com/KushPatel29/retro-client-data-intake/actions/workflows/ci.yml"
+      ]
+    },
+    {
+      "id": "canada-rental-housing-monitor",
+      "cardId": "p-rental-housing",
+      "title": "Canada Rental Housing Monitor",
+      "repository": "https://github.com/KushPatel29/canada-rental-housing-monitor",
+      "liveApp": null,
+      "liveStatus": "repository-only",
+      "testCount": 45,
+      "testCommand": "dbt build --project-dir dbt --profiles-dir dbt && python -m pytest -q",
+      "dataClassification": "public-open-data-and-synthetic",
+      "priority": "specialist",
+      "productShape": "Contract-tested pipeline over CMHC, Statistics Canada and Bank of Canada data for 15 metros, a fictional GTA landlord under Ontario rent control, a dbt model on DuckDB and Power BI measures, refreshed monthly by CI",
+      "primaryDecision": "Where is renting getting harder and is supply keeping up, and for a GTA landlord, where is the rent upside and how much can rent control let it capture?",
+      "capabilities": [
+        "housing",
+        "real-estate",
+        "public-data",
+        "data-contracts",
+        "dbt",
+        "duckdb",
+        "sql",
+        "power-bi",
+        "dax",
+        "property-kpis"
+      ],
+      "evidence": [
+        "https://github.com/KushPatel29/canada-rental-housing-monitor/blob/main/README.md",
+        "https://github.com/KushPatel29/canada-rental-housing-monitor/blob/main/docs/case_study.md",
+        "https://github.com/KushPatel29/canada-rental-housing-monitor/blob/main/powerbi/README.md",
+        "https://github.com/KushPatel29/canada-rental-housing-monitor/actions/workflows/data.yml"
       ]
     },
     {

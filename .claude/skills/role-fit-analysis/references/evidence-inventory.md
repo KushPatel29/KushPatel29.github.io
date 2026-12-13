@@ -1,7 +1,7 @@
 # Evidence inventory — Kush Patel
 
 inventory-verified: 2026-10-26
-manifest-totals: 23 projects · 15130 tests
+manifest-totals: 24 projects · 15175 tests
 
 This ledger is the fallback when `scripts/evidence-snapshot.mjs` cannot run (no
 repo checkout). When the snapshot runs, the snapshot wins wherever the two
@@ -157,6 +157,7 @@ marked PAID+PROJECT has both; cite the paid evidence first.
 | DCF valuation | PROJECT | Excel FP&A `valuation/`: lululemon FY2025 SEC filings, five-year cash flows, three scenarios, WACC and terminal-growth sensitivities, formula workbook tied to a Python model | educational valuation dated 17 March 2026; not investment advice or paid valuation work |
 | Excel VBA / macros | PROJECT | Toronto Produce Market Pulse `excel_vba/`: monthly pack macro (refresh, every reconciliation check, summary sheet, dated PDF export, run log, Outlook draft) and validated ERP price-list CSV export; imported, compiled and run in desktop Excel, including a deliberately failed check that blocks the export | no VBA in a job; one workbook |
 | Revenue growth management (price-volume-mix, promotion ROI, trade spend) | PROJECT | Toronto Produce Market Pulse: item-level gross-margin bridge 2019–2023 in Python, Excel (waterfall, zero check) and DAX; 105 promotion events scored for lift, break-even lift, trade spend and ROI against a planted truth | synthetic shipments and promotions on real terminal costs; no syndicated (Nielsen/Circana) or retailer POS data |
+| Housing and real estate analytics (rental market, landlord KPIs) | PROJECT | Canada Rental Housing Monitor: CMHC rents and vacancy, starts and completions against population, rent-to-income; fictional GTA landlord with loss-to-lease, NOI, same-property growth, arrears aging under Ontario rent control | no paid real-estate role; the landlord is fictional and its results are modelled |
 | Privacy impact assessment | PROJECT | AML `docs/PRIVACY_IMPACT_ASSESSMENT.md` and `governance/privacy_inventory.json`: 105 classified columns across 14 files; coverage and masking tests; 12 risks with remaining organizational controls stated | synthetic customer data; no privacy-officer approval or production compliance certification |
 
 ## 5. Not evidenced anywhere
@@ -215,6 +216,7 @@ Mirrors `portfolio-manifest.json` (checked by `tools/check-role-fit-skill.mjs`).
 | HR Attrition Analytics | p-hr-attrition | 823 | synthetic | yes | DA, people analytics — survival analysis, SQL |
 | Supply Chain Analytics — dbt | p-dbt | 157 | synthetic | no | AE — dbt contracts, unit tests, SCD2, MetricFlow, Databricks and Snowflake runs reconciled to DuckDB; nightly Airflow scheduler in CI |
 | Retro Client Data Intake | p-retro-intake | 385 | synthetic | yes | data integration, BI, data analyst, BA — monthly client-file intake for a life retrocession reinsurer on synthetic files: hash-logged intake, per-client layout mapping to one standard format, 23 set-based SQL rules, reconciliation to control totals and last month's inforce, load-or-hold gate, exception report and follow-up email per client; 156 of 156 planted problems caught, 0 false alarms; T-SQL version, PowerShell intake, ADF template (not deployed), six-page Power BI PBIP | 
+| Canada Rental Housing Monitor | p-rental-housing | 45 | public-open-data-and-synthetic | no | housing/real-estate DA, BI, AE, public-sector analyst — real CMHC, Statistics Canada and Bank of Canada data for 15 metros held to written contracts (rent-to-income, vacancy, completions per 100 new residents, starts); fictional GTA landlord under Ontario rent control (guideline cap, post-2018 exemption, vacancy decontrol) with GPR to NOI, loss-to-lease, same-property NOI growth, arrears aging; messy PMS exports caught and logged; rent roll reconciles to ledger; dbt on DuckDB; Power BI DAX measures and build guide (no .pbix committed); CI re-pulls sources monthly |
 | Toronto Produce Market Pulse | p-market-pulse | 101 | public-open-data-and-synthetic | yes | pricing/commercial DA, FA, BI — 68,593 real Toronto wholesale prices; pricing-policy replay, customer terms, margin variance by cause, price-volume-mix bridge, promotion break-even and ROI; Excel with VBA monthly pack; Power BI model in TMDL (38 measures, dynamic RLS, fr-CA translations) opened and queried in Desktop |
 | Legacy-to-Fabric Migration | p-migration | 486 | synthetic | yes | DE, BA — GO/NO-GO cutover gate, charter, RACI, 16-story backlog with CI-executed acceptance criteria |
 
